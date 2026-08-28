@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Quicksand:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  background-color: #ffffff;
+  color: #5a3d4d;
+}
+
+h1, h2 {
+  font-family: 'Baloo 2', cursive;
+}
+
+header {
+  background-color: #E7B0C9; 
+  color: #5a3d4d;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  background-color: #F5E2E2; 
+  color: #5a3d4d;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+nav {
+  background-color: #EBD0D7;
+  text-align: center;
+  padding: 10px;
+}
+
+nav a {
+  color: #5a3d4d;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+#home {
+  text-align: center;
+  padding: 40px;
+  background-color: #fff5f9;
+}
+
+#home h2 {
+  margin-bottom: 5px;
+}
+
+#home p {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#home button {
+  background-color: #E7B0C9;
+  color: #fff5f9;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+#home button:hover {
+  background-color: #5a3d4d;
+  color: #fff5f9;
+}
+
+#hobbies {
+  text-align: center;
+  padding: 40px;
+}
+
+.hobbies-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.hobby {
+  text-align: center;
+  background-color: #F5E2E2;
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hobby img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 2px solid #E7B0C9;
+  border-radius: 10px;
+}
+
+#sobre-mi h2 {
+  text-align: center;
+}
+
+.sobre-mi-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 20px;
+  background-color: #ffffff;
+}
+
+.texto {
+  max-width: 450px;
+}
+
+.texto p {
+  margin-bottom: 15px;
+}
+
+.foto {
+  width: 200px;
+  height: 200px;
+  background-color: #EBD0D7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+#contacto {
+  text-align: center;
+  padding: 40px;
+  background-color: #fff5f9;
+}
+
+#contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 300px;
+  margin: auto;
+}
+
+#contacto input, #contacto button {
+  padding: 10px;
+  border: 1px solid #E7B0C9;
+  border-radius: 5px;
+}
+
+#contacto button {
+  background-color: #E7B0C9;
+  color: #fff5f9;
+  border: none;
+}
+
+#contacto button:hover {
+  background-color: #5a3d4d;
+  color: #fff5f9;
+}
+
+footer {
+  background-color: #5a3d4d;
+  color: #fff5f9;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+}
+
+.footer-links a {
+  color: #E7B0C9;
+  margin-left: 10px;
+  text-decoration: none;
+}
